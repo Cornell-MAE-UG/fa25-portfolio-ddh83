@@ -152,27 +152,19 @@ The script found these properties for the wrench design. These numbers make the 
 
 *reflection*
 
-1. 
-
-*What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?*
+* *What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?*
 
 If I were to continue designing this wrench as a product, I would primarily focus on the surfaces that a consumer would touch and otherwise evaluate for the quality of the wrench. I would design and choose materials for the handle (which was not considered in this project), round sharp corners in the base design, and work on the surface finish and fitting of the final product. These considerations create a product that is safer, more comfortable to use, and more appealing for a consumer.  
 
-2. 
-
-*What additional information, knowledge and skills would you need to acquire to fullydesign, cost and manufacture such a torque wrench?*
+* *What additional information, knowledge and skills would you need to acquire to fullydesign, cost and manufacture such a torque wrench?*
 
 To finish manufacturing this wrench, I would need to know what finishes would give my wrench visual appeal and longevity, what materials are preferred in tool handles, and what the best design for a handle attachment would be. I would also need to know the associated costs with these factors.
 
-3. 
-
-*Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?*
+* *Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?*
 
 If I worked in a tool manufacturing location, I would seek to borrow and assess existing handle designs and finishing methods, because this would possibly reduce additional costs. Otherwise, I would use contacts with other people in similar industries to gather ideas and recieve expert opinions. 
 
-4. 
-
-*As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?*
+* *As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?*
 
 Engineers are equipped to create modern solutions. These solutions can be new, unproven ideas, which makes it important for us engineers to constantly learn and innovate. 
 
