@@ -190,51 +190,83 @@ From the numerical properties, I wrote a Matlab script to calculate the relevant
 To calculate values for my designs, I wrote the following piece of code. This code corresponds with the material property inputs for the two steels used (M42 tool and 1095 carbon).
 
 _____________________________________________________________________________________________
+
 I=(b*h^3)/12;
+
 LPD = (M*L^2)/(3*E*I);
+
 fprintf('load point deflection: %.2f in \n', LPD)
 
 stress = M*(h/2)/I/10^3;
+
 fprintf('max normal stress: %.2f ksi \n', stress)
 
 xo = su/stress/10^3;
+
 fprintf('safety factor for strength: %.2f \n', xo)
 
 a = 0.04;
+
 F = 1.12;
+
 Sg = 6*M/(h^2*b);
+
 K = F*Sg*sqrt(pi*a);
+
 xk = KIC/K;
+
 fprintf('safety factor for crack growth: %.2f \n', xk)
 
 xs = sfatigue/(stress*10^3);
+
 fprintf('safety factor for fatigue: %.2f \n', xs)
 
 n = 0;
+
 if LPD<1
+
    disp('deflection not satisfied')
+
    n = n + 1;
+
 end
+
 if xo<2
+
    disp('yield strength not satisfied')
+
    n = n + 1;
+
 end
+
 if xk<2
+
    disp('fracture not satisfied')
+
    n = n + 1;
+
 end
+
 if xs<1.5
+
    disp('fatigue not satisfied')
+
    n = n + 1;
+
 end
+
 if n == 0
+
    disp('all conditions met')
+
 end
 
 weight = b*h*L*rho;
+
 fprintf('unit weight: %.2f lbs \n', weight)
 
 price = weight*cost;
+
 fprintf('unit price: %.2f dollars \n', price)
 ________________________________________________________________________________________________________
 
