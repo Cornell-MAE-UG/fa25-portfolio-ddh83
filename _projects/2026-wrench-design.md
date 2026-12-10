@@ -88,6 +88,8 @@ This design yielded these values in the script calculations:
 
 * normal stress = 39.43 ksi
 
+![Shaded rendering of earlier version]({{ "/assets/images/2026wrench/wimprove.png" | relative_url }}){: .inline-image-c style="width: 576px"}
+
 *FEM analysis*
 
 With my FEM model, I fixed the driver part of the wrench at 0 deflection, and I applied a force of 28.5 lbf at the end of the 21 in wrench. 
