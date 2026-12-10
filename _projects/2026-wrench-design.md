@@ -8,6 +8,12 @@ image: /assets/images/2026wrench/wrench.png
 
 This project involved using FEM analysis on torque wrench designs, and comparing the results to beam-theory-based calculations. 
 
+
+
+
+
+
+
 **Part 1**
 
 *calculations*
@@ -16,21 +22,35 @@ The first part of this project is to calculate the deflection, the stress, and t
 
 ___________________________________________________________________________
 name = ’M42 Steel’; % material name
+
 M = 600; % max torque (in-lbf)
+
 L = 16; % length from drive to where load applied (inches)
+
 h = 0.45; % width
+
 b = 0.5; % thickness
+
 E = 32.E6; % Young’s modulus (psi)
+
 nu = 0.29; % Poisson’s ratio
+
 su = 370.E3; % tensile strength use yield or ultimate depending on material (psi)
+
 KIC = 15.E3; % fracture toughness (psi sqrt(in))
-3
+
 sfatigue = 150.e3; % fatigue strength from Granta for 10^5 cycles, R = -1 (used roughly)
+
 rho = 0.29 % pound per cubic inch
+
 cost = 6 % dollars per pound
+
 recyclable = ’yes’ % look for check mark
+
 fresh_water_resistance = ’acceptable’ % from database
+
 machinability = ’average’ % machinability rating
+
 ______________________________________________________________
 
 My code returned these results:
@@ -58,22 +78,38 @@ As seen in the pictures below, I used a point close to the center of the wrench 
 **Part 2**
 
 By iterating with my script, I created this design:
+
 ______________________________________________________________________________________________
 name = '1095 Carbon Steel'; % material name
+
 M = 600; % max torque (in-lbf)
+
 L = 21; % length from drive to where load applied (inches)
+
 h = 0.31; % width
+
 b = 0.95; % thickness
+
 E = 30.E6; % Young's modulus (psi)
+
 nu = 0.29; % Poisson's ratio
+
 su = 86.E3; % tensile strength use yield or ultimate depending on material (psi)
+
 KIC = 47.E3; % fracture toughness (psi sqrt(in))
+
 sfatigue = 60.e3; % fatigue strength from Granta for 10^5 cycles, R = -1 (used roughly
+
 rho = 0.280; % pound per cubic inch
+
 cost = 0.7; % dollars per pound
+
 recyclable = 'yes'; % look for check mark
+
 fresh_water_resistance = 'acceptable'; % from database
+
 machinability = 'average'; % machinability rating
+
 _______________________________________________________________________
 
 Below is a model of my design. Although I made the head of the wrench larger to accomodate the driver, I considered this to be a negligible factor in stress and deflection analysis, because the additional material is close to the driver (where the deflection is fixed at 0). 
