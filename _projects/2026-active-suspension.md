@@ -6,13 +6,13 @@ technologies: placeholder
 image: /assets/images/vines.png
 ---
 
-**MAE 3260 Final Group Work: Designing an Active Suspension System for a Toyota Prius**
+**MAE 3260 Final Group Work: Designing an Active Suspension System for a Toyota Prius (WIP)**
 
-12/7/2026
+12/7/2026 
 
 Finn Woods, Tyler Yao, Daniel Han
 
-The work below is directly taken from our group work report. I was primarily responsible for finding relevant vehicle data and performance requirements.
+The work below contains an excerpt from our group work report. I was primarily responsible for finding relevant vehicle data and performance requirements.
 
 ________________________________________________________________________________________________________
 
